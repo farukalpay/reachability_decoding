@@ -1,0 +1,120 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  --font-mono: "SFMono-Regular", "Menlo", "Monaco", "Consolas", monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  overflow: hidden;
+  min-height: 100vh;
+  margin: 0;
+  background:
+    linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+    #080b10;
+  background-size: 28px 28px;
+  color: #e5edf7;
+}
+
+button,
+textarea,
+input {
+  font: inherit;
+}
+
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+.react-flow__attribution {
+  display: none;
+}
+
+.grammar-editor-shell .cm-editor {
+  height: 100%;
+  background: #080b10 !important;
+  color: #d7e0ea !important;
+  caret-color: #67e8f9;
+}
+
+.grammar-editor-shell .cm-scroller {
+  background: #080b10 !important;
+}
+
+.grammar-editor-shell .cm-content {
+  background: #080b10 !important;
+}
+
+.grammar-editor-shell .cm-gutters {
+  background: #090d13 !important;
+  border-right: 1px solid rgba(255, 255, 255, 0.08) !important;
+}
+
+.grammar-editor-shell .cm-line {
+  color: #d7e0ea;
+}
+
+.grammar-editor-shell .cm-editor.cm-focused {
+  outline: 1px solid rgba(103, 232, 249, 0.28);
+}
+
+.grammar-editor-shell .cm-editor .cm-selectionBackground,
+.grammar-editor-shell .cm-editor.cm-focused .cm-selectionBackground {
+  background-color: rgba(56, 189, 248, 0.42) !important;
+}
+
+.grammar-editor-shell .cm-content ::selection,
+.grammar-editor-shell .cm-line ::selection {
+  background: rgba(56, 189, 248, 0.46) !important;
+  color: #f8fafc !important;
+}
+
+.grammar-editor-shell .cm-selectionMatch {
+  background-color: rgba(14, 165, 233, 0.2) !important;
+}
+
+.grammar-editor-shell .cm-tooltip {
+  background: #0d131c !important;
+  border-color: rgba(148, 163, 184, 0.28) !important;
+  color: #d7e0ea !important;
+}
+
+.grammar-editor-shell .cm-diagnostic {
+  background: rgba(251, 113, 133, 0.1) !important;
+  color: #ffe4e6 !important;
+}
+
+.viewport-controls {
+  overflow: hidden;
+  border: 1px solid rgba(148, 163, 184, 0.22) !important;
+  border-radius: 6px !important;
+  background: rgba(8, 11, 16, 0.86) !important;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+}
+
+.viewport-controls .react-flow__controls-button {
+  width: 30px;
+  height: 30px;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.18);
+  background: rgba(15, 20, 28, 0.96);
+  color: #cbd5e1;
+  fill: #cbd5e1;
+}
+
+.viewport-controls .react-flow__controls-button:hover {
+  background: rgba(103, 232, 249, 0.12);
+  color: #ecfeff;
+  fill: #ecfeff;
+}
+
+.viewport-controls .react-flow__controls-button svg {
+  max-width: 15px;
+  max-height: 15px;
+}
